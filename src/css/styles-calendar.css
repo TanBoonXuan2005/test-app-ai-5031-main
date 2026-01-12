@@ -1,0 +1,34 @@
+.react-calendar {
+    width: 100%;
+    border: none;
+    border-radius: 0.5rem;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+  }
+  
+  .react-calendar__tile--active {
+    background: #0d6efd !important;
+    color: white !important;
+  }
+  
+  .react-calendar__tile--now {
+    background: #f8f9fa !important;
+    color: #212529 !important;
+  }
+  
+  .react-calendar__navigation button {
+    color: #0d6efd;
+    min-width: 44px;
+    background: none;
+    font-size: 1.25rem;
+    margin-top: 8px;
+  }
+  
+  .react-calendar__month-view__days__day--weekend {
+    color: #dc3545;
+  }
+  
+  .react-calendar__tile:enabled:hover,
+  .react-calendar__tile:enabled:focus {
+    background-color: #e9ecef;
+  }
+  
